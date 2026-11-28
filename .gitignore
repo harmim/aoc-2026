@@ -1,0 +1,8 @@
+/.session
+/input/
+/input-test/
+/.agents/skills/
+/bin/
+*.test
+.DS_Store
+.idea/
