@@ -65,7 +65,6 @@ if [[ ! $session =~ ^[[:alnum:]]+$ ]]; then
 fi
 tmp=$(mktemp "input/.day$nn.XXXXXX")
 trap 'rm -f -- "$registry" "$tmp"' EXIT
-# Pass the session on stdin so it stays out of curl's command line.
 status=$(printf 'Cookie: session=%s\n' "$session" | curl --disable --fail --silent --show-error \
     --max-time 30 --header @- --output "$tmp" --write-out '%{http_code}' \
     "https://adventofcode.com/2026/day/$day/input")
