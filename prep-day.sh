@@ -15,7 +15,7 @@ if [[ ! -e day$nn/main.go ]]; then
     cat > "day$nn/main.go" <<EOF
 package main
 
-import "github.com/harmim/aoc-2026/internal/aoc"
+import "aoc-2026/internal/aoc"
 
 func main() {
 	aoc.Run("$nn", part1, part2)
