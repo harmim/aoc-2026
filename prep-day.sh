@@ -12,14 +12,9 @@ printf -v nn '%02d' "$day"
 mkdir -p "day$nn" input input-test
 
 if [[ ! -e day$nn/main.go ]]; then
-    cat > "day$nn/main.go" <<EOF
+    if [[ ! -e day$nn/solve.go ]]; then
+        cat > "day$nn/solve.go" <<'EOF'
 package main
-
-import "aoc-2026/internal/aoc"
-
-func main() {
-	aoc.Run("$nn", part1, part2)
-}
 
 func part1(input string) string {
 	return "TODO"
@@ -27,6 +22,17 @@ func part1(input string) string {
 
 func part2(input string) string {
 	return "TODO"
+}
+EOF
+    fi
+
+    cat > "day$nn/main.go" <<EOF
+package main
+
+import "aoc-2026/internal/aoc"
+
+func main() {
+	aoc.Run("$nn", part1, part2)
 }
 EOF
 fi
