@@ -10,9 +10,9 @@ From the repository root, run:
 ./prep-day.sh 1
 ```
 
-This creates `day01/solve.go` and an empty `input-test/01.txt` for the example. It also registers the day with the shared runner in `days_gen.go`. The script preserves your edits to the solver and input files.
+This creates `day01/solve.go` and an empty `input-test/01.txt` for the example. It also registers the day with the shared runner in `days_gen.go`. The script preserves your edits to the solver and input files. Commit your test fixtures under `input-test/` alongside the corresponding solver.
 
-Save your personal input as `input/01.txt`. To download it automatically after the puzzle unlocks, put the value of your Advent of Code `session` cookie in `.session` at the project root and rerun the script. Git ignores the cookie and both input directories.
+Save your personal input as `input/01.txt`. To download it automatically after the puzzle unlocks, put the value of your Advent of Code `session` cookie in `.session` at the project root and rerun the script. Git ignores `.session` and the personal inputs under `input/`.
 
 ## Solve and run
 
