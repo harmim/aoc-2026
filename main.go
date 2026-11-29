@@ -14,8 +14,8 @@ func main() {
 		os.Exit(2)
 	}
 	day, err := strconv.Atoi(os.Args[1])
-	if err != nil || day < 1 || day > 25 {
-		fmt.Fprintln(os.Stderr, "DAY must be a number from 1 to 25.")
+	if err != nil || day < 1 || day > 12 {
+		fmt.Fprintln(os.Stderr, "DAY must be a number from 1 to 12.")
 		os.Exit(2)
 	}
 

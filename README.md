@@ -4,7 +4,7 @@ My Advent of Code solutions in Go. Each day has two solver functions in its own 
 
 ## Prepare a day
 
-From the repository root, run:
+From the repository root, pass a day from 1 to 12:
 
 ```sh
 ./prep-day.sh 1

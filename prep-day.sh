@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-if [[ $# != 1 || ! ${1:-} =~ ^([1-9]|0[1-9]|1[0-9]|2[0-5])$ ]]; then
-    echo "Usage: $0 DAY (1–25)" >&2
+if [[ $# != 1 || ! ${1:-} =~ ^(0?[1-9]|1[0-2])$ ]]; then
+    echo "Usage: $0 DAY (1–12)" >&2
     exit 2
 fi
 
