@@ -1,9 +1,9 @@
-package main
+package day01
 
-func part1(input string) string {
+func Part1(input string) string {
 	return "TODO"
 }
 
-func part2(input string) string {
+func Part2(input string) string {
 	return "TODO"
 }
