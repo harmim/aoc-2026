@@ -4,8 +4,10 @@ package main
 
 import (
 	"aoc-2026/day01"
+	"aoc-2026/day02"
 )
 
 var days = map[string]func(string){
 	"01": solver(day01.Part1, day01.Part2),
+	"02": solver(day02.Part1, day02.Part2),
 }

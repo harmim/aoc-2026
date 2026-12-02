@@ -31,3 +31,4 @@ The runner prints each answer and its elapsed time.
 | Puzzle | Solution | Part 1 | Part 2 |
 | --- | --- | :---: | :---: |
 | [Day 1](https://adventofcode.com/2026/day/1) | [Go](day01/solve.go) | ⭐ | ⭐ |
+| [Day 2](https://adventofcode.com/2026/day/2) | [Go](day02/solve.go) | ⭐ | ⭐ |
