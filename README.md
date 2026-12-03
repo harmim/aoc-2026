@@ -32,3 +32,4 @@ The runner prints each answer and its elapsed time.
 | --- | --- | :---: | :---: |
 | [Day 1](https://adventofcode.com/2026/day/1) | [Go](day01/solve.go) | ⭐ | ⭐ |
 | [Day 2](https://adventofcode.com/2026/day/2) | [Go](day02/solve.go) | ⭐ | ⭐ |
+| [Day 3](https://adventofcode.com/2026/day/3) | [Go](day03/solve.go) | ⭐ | ⭐ |
